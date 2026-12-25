@@ -10,8 +10,7 @@ with open("README.rst") as readme_file:
 with open("HISTORY.rst") as history_file:
     history = history_file.read()
 
-requirements = ["requests==2.34.2"]
-setup_requirements = ["requests==2.34.2"]
+requirements = ["requests"]
 
 setup(
     author="Samridha Man Shrestha",
@@ -37,7 +36,6 @@ setup(
     name="ritpytrading",
     packages=find_packages(include=["ritpytrading"]),
     python_requires=">=3.11",
-    setup_requires=setup_requirements,
     url="https://github.com/SamSamhuns/ritpytrading",
     version="0.1.7",
     zip_safe=False,
