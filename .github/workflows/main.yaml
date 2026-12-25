@@ -11,7 +11,7 @@ jobs:
     runs-on: ubuntu-22.04
     strategy:
       matrix:
-        python-version: [3.8]
+        python-version: ["3.11"]
 
     steps:
       - uses: actions/checkout@v4
@@ -31,7 +31,7 @@ jobs:
 
       - name: Run coverage
         run: |
-          coverage run --source ritpytrading setup.py test
+          coverage run --source ritpytrading -m unittest discover
           coverage report -m
 
   # Optional: upload coverage to Codecov
@@ -40,10 +40,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Set up Python 3.7
+      - name: Set up Python 3.11
         uses: actions/setup-python@v5
         with:
-          python-version: 3.7
+          python-version: "3.11"
       - name: Install codecov
         run: pip install codecov coverage
       - name: Upload coverage to Codecov

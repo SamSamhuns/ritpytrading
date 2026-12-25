@@ -25,7 +25,7 @@ A GitHub markdown flavor documentation can be found in ``documentation/README.md
 Requirements
 
 
--   Python 3.6+
+-   Python 3.11+
 
 -   `The Rotman Interactive Trading Client <http://rit.rotman.utoronto.ca/software.asp>`_
 
